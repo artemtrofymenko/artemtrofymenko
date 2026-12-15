@@ -35,11 +35,11 @@ Five cases in one shape: the problem, what I built or did, the number, and where
 **[career-ops](https://github.com/career-ops-hq/career-ops)** · open-source contributions<br>
 **Problem.** An open-source AI job-search agent with over 85,000 stars had tests that were green on every CI platform and still failed, or never ran, on a default Windows install, and checks that could pass by looking in the wrong place.<br>
 **Did.** Fixes, regression tests and reviews in a project I contribute to and did not create. Every change carries a number from before and after, and a new test shown failing against the old code.<br>
-**Result.** [77 merged pull requests](https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+author%3Aartemtrofymenko+is%3Amerged), 31 pull requests of other people reviewed and 18 issues filed, 16 of them closed, from 18 August to 1 December 2026. One of the latest: an opt-in gate that drops clear mismatches by title, must-haves, occupation and salary before any tokens are spent ([#7813](https://github.com/career-ops-hq/career-ops/pull/7813)). From the project author's [merge note](https://github.com/career-ops-hq/career-ops/pull/3267):
+**Result.** [85 merged pull requests](https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+author%3Aartemtrofymenko+is%3Amerged), 31 pull requests of other people reviewed and 19 issues filed, 17 of them closed, from 18 August to 15 December 2026. One of the latest: the employer check no longer takes a job board's copy of a posting (Arbeitsagentur, Welcome to the Jungle) for the employer's own ([#8864](https://github.com/career-ops-hq/career-ops/pull/8864)). From the project author's [merge note](https://github.com/career-ops-hq/career-ops/pull/3267):
 
 > Measured-not-reasoned on the actual machine it reproduces on is the gold standard.
 
-**Check it.** [The full record](https://artemtrofymenko.github.io/open-source-record/), with each merged change up to 1 December, the maintainers' notes and what I could not verify.
+**Check it.** [The full record](https://artemtrofymenko.github.io/open-source-record/), with each merged change up to 15 December, the maintainers' notes and what I could not verify.
 
 **[LeakRelay](https://www.leakrelay.com/)** · missed-call response for restoration companies<br>
 **Problem.** The idea: US water-damage restoration companies lose emergency jobs when nobody picks up after hours. Before building further, I needed to know whether that was true.<br>
