@@ -8,7 +8,7 @@
 
 I spent around 20 years running B2B businesses as a founder and managing director: production planning, suppliers, commercial agreements, delivery. Now I turn operational problems into working tools with AI agents. My part is the one agents are worst at: deciding what "correct" means, and checking the result where it is actually used.
 
-Spain · remote Europe / EMEA · Ukrainian, Russian, English
+Spain · remote (Europe / EMEA), or hybrid / on-site in the Valencian Community · Ukrainian, Russian, English
 
 ## Work you can check
 
@@ -50,7 +50,7 @@ Five cases in one shape: the problem, what I built or did, the number, and where
 **[Agent Ops Notes](https://github.com/artemtrofymenko/agent-ops-notes)** · how I run AI agents<br>
 Shared context, one writer per file, and checks made where the result lands rather than where the tool says it put it, with the incidents that taught me each rule.
 
-Smaller: [Revenue Leak Roast](https://github.com/artemtrofymenko/RevenueLeakRoast), a deterministic offer teardown · [Telegram AI Automation Kit](https://github.com/artemtrofymenko/Telegram_AI_Automation_Kit_Public), a workflow UI with mock data.
+Smaller: [Revenue Leak Roast](https://github.com/artemtrofymenko/RevenueLeakRoast), a deterministic offer teardown · [Telegram AI Automation Kit](https://github.com/artemtrofymenko/Telegram_AI_Automation_Kit_Public), a workflow UI with mock data · [Done, Allegedly: the starter](https://github.com/artemtrofymenko/done-allegedly-starter), operating rules for Claude Code and Codex, tested with and without them.
 
 ## How I work
 
