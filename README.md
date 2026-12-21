@@ -33,13 +33,13 @@ Five cases in one shape: the problem, what I built or did, the number, and where
 **Check it.** [Agent Ops Notes](https://github.com/artemtrofymenko/agent-ops-notes) describes the method and the incidents behind each rule. The memory itself is private.
 
 **[career-ops](https://github.com/career-ops-hq/career-ops)** · open-source contributions<br>
-**Problem.** An open-source AI job-search agent with over 85,000 stars had tests that were green on every CI platform and still failed, or never ran, on a default Windows install, and checks that could pass by looking in the wrong place.<br>
+**Problem.** An open-source AI job-search agent with over 89,000 stars had tests that were green on every CI platform and still failed, or never ran, on a default Windows install, and checks that could pass by looking in the wrong place.<br>
 **Did.** Fixes, regression tests and reviews in a project I contribute to and did not create. Every change carries a number from before and after, and a new test shown failing against the old code.<br>
-**Result.** [85 merged pull requests](https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+author%3Aartemtrofymenko+is%3Amerged), 31 pull requests of other people reviewed and 19 issues filed, 17 of them closed, from 18 August to 15 December 2026. One of the latest: the employer check no longer takes a job board's copy of a posting (Arbeitsagentur, Welcome to the Jungle) for the employer's own ([#8864](https://github.com/career-ops-hq/career-ops/pull/8864)). From the project author's [merge note](https://github.com/career-ops-hq/career-ops/pull/3267):
+**Result.** [102 merged pull requests](https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+author%3Aartemtrofymenko+is%3Amerged), 34 pull requests of other people reviewed and 26 issues filed, 23 of them closed, from 18 August to 21 December 2026. One of the latest: a US-only search no longer lets in "Perth, WA, Australia" by reading WA as Washington ([#9532](https://github.com/career-ops-hq/career-ops/pull/9532)). From the project author's [merge note](https://github.com/career-ops-hq/career-ops/pull/3267):
 
 > Measured-not-reasoned on the actual machine it reproduces on is the gold standard.
 
-**Check it.** [The full record](https://artemtrofymenko.github.io/open-source-record/), with each merged change up to 15 December, the maintainers' notes and what I could not verify.
+**Check it.** [The full record](https://artemtrofymenko.github.io/open-source-record/), with each merged change up to 21 December, the maintainers' notes and what I could not verify.
 
 **[LeakRelay](https://www.leakrelay.com/)** · missed-call response for restoration companies<br>
 **Problem.** The idea: US water-damage restoration companies lose emergency jobs when nobody picks up after hours. Before building further, I needed to know whether that was true.<br>
@@ -61,6 +61,6 @@ Smaller: [Revenue Leak Roast](https://github.com/artemtrofymenko/RevenueLeakRoas
 
 ## Open to
 
-Business Operations, AI workflow automation and internal tools roles, remote in Europe / EMEA.
+Business Operations, AI workflow automation and internal tools roles: remote, or hybrid / on-site in the Valencian Community, Spain.
 
 **[LinkedIn](https://www.linkedin.com/in/trofymenko-artem/)** · **[GitHub](https://github.com/artemtrofymenko)**
