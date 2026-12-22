@@ -1,6 +1,6 @@
 # Artem Trofymenko
 
-**Business Operations · AI Workflow Automation & Internal Tools**
+**AI Workflow Automation & Internal Tools · Business Operations**
 
 <p align="center">
   <img src="assets/built-for-the-messy-reality.gif" width="420" alt="A tidy three-step system, context, build, verify, meets a piece that does not fit and is rebuilt around it. Built for the messy reality.">
@@ -17,13 +17,13 @@ Five cases in one shape: the problem, what I built or did, the number, and where
 **[ReadyCSV](https://www.readycsv.com)** · CSV preflight for HubSpot imports<br>
 **Problem.** Agencies and RevOps consultants have to clean client CSVs before a HubSpot import, sometimes with data that may not leave their own environment.<br>
 **Built.** A workspace that runs entirely in the browser: load a CSV, see blockers, warnings and safe fixes with the reason for each, repair in place, and export a cleaned copy with an issue report. No upload, no account, no AI calls.<br>
-**Result.** Measured in release quality, not sales. In October a separate review reproduced a delimiter bug that made an uneven row look valid, and required a regression test before the fix shipped. The releases of 27 October and 2 November 2026 each passed 192 unit and 64 end-to-end tests before going live, then checks on the live site.<br>
+**Result.** Measured in release quality, not sales. In October a separate review reproduced a delimiter bug that made an uneven row look valid, and required a regression test before the fix shipped. The release of 21 December 2026 passed 229 unit and 72 end-to-end tests before going live.<br>
 **Check it.** [readycsv.com](https://www.readycsv.com), with a synthetic sample file. The code is private.
 
 **[SkuSum](https://www.skusum.com)** · Amazon payouts into a journal that balances<br>
 **Problem.** Amazon pays a seller one number per settlement, and the books need it split into a dozen categories that still tie back to that payout.<br>
 **Built.** A web app and a Chrome extension that read the settlement report in the browser and produce a QuickBooks or Xero journal tied to the payout, plus profit per SKU when the orders, ads and cost files are added. No upload, no login, no Amazon connection. The journal balances in integer cents, and one that does not tie to the payout is not exported.<br>
-**Result.** Accuracy was validated; willingness to pay was not. Across 8 genuine seller settlement files, all but 37 of 174,806 lines were placed automatically (census of 8 September 2026), and a draft from a real UK settlement imported into Xero as one valid journal that matches the payout (21 October). Suggestions from a public review thread became the export-blocking rule. On the market side, cold email to 165 bookkeeping firms brought one substantive reply, and the two bookkeepers who engaged in depth declined to pay: one needs a tool that fetches the data by itself, the other would not share client files. No paying customer as of 3 November 2026.<br>
+**Result.** Accuracy was validated; willingness to pay was not. Across 8 genuine seller settlement files, all but 37 of 174,806 lines were placed automatically (census of 8 September 2026), and a draft from a real UK settlement imported into Xero as one valid journal that matches the payout (21 October). Suggestions from a public review thread became the export-blocking rule. On the market side, cold email to 165 bookkeeping firms brought one substantive reply. I paid one practising bookkeeper to try to break the journal mapping. Bookkeepers who tested it and bookkeepers who did not raised the same objection: they do not trust software that sits on the internet and worry about their data being compromised. Two who went deeper declined to pay: one needs a tool that fetches the data by itself, the other would not share client files. No paying customer as of 3 November 2026.<br>
 **Check it.** [The web app](https://www.skusum.com/app/), the [Chrome Web Store listing](https://chromewebstore.google.com/detail/bjlbhfiacebdjjcblkhllhlobghakonp) and the [public review thread](https://www.indiehackers.com/post/built-a-local-first-amazon-profit-by-sku-quickbooks-xero-journal-tool-looking-for-founding-users-ce698322af). The code is private.
 
 **Shared memory for AI agents** · the system behind [Agent Ops Notes](https://github.com/artemtrofymenko/agent-ops-notes)<br>
@@ -34,8 +34,8 @@ Five cases in one shape: the problem, what I built or did, the number, and where
 
 **[career-ops](https://github.com/career-ops-hq/career-ops)** · open-source contributions<br>
 **Problem.** An open-source AI job-search agent with over 89,000 stars had tests that were green on every CI platform and still failed, or never ran, on a default Windows install, and checks that could pass by looking in the wrong place.<br>
-**Did.** Fixes, regression tests and reviews in a project I contribute to and did not create. Every change carries a number from before and after, and a new test shown failing against the old code.<br>
-**Result.** [102 merged pull requests](https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+author%3Aartemtrofymenko+is%3Amerged), 34 pull requests of other people reviewed and 26 issues filed, 23 of them closed, from 18 August to 21 December 2026. One of the latest: a US-only search no longer lets in "Perth, WA, Australia" by reading WA as Washington ([#9532](https://github.com/career-ops-hq/career-ops/pull/9532)). From the project author's [merge note](https://github.com/career-ops-hq/career-ops/pull/3267):
+**Did.** Fixes, regression tests and reviews in a project I contribute to and did not create. I specify and verify; AI coding agents write the code. Every change carries a number from before and after, and a new test shown failing against the old code.<br>
+**Result.** [102 merged pull requests](https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+author%3Aartemtrofymenko+is%3Amerged), 34 pull requests of other people reviewed and 26 issues filed, 23 of them closed, from 18 August to 21 December 2026. One example: an old pinned posting stopped the scanner at 18 listings on a venture fund's job board; after the fix it read 424 rows ([#6406](https://github.com/career-ops-hq/career-ops/pull/6406)). From the project author's [merge note](https://github.com/career-ops-hq/career-ops/pull/3267):
 
 > Measured-not-reasoned on the actual machine it reproduces on is the gold standard.
 
@@ -61,6 +61,6 @@ Smaller: [Revenue Leak Roast](https://github.com/artemtrofymenko/RevenueLeakRoas
 
 ## Open to
 
-Business Operations, AI workflow automation and internal tools roles: remote, or hybrid / on-site in the Valencian Community, Spain.
+AI Operations, AI workflow automation and internal tools roles, and Business Operations where AI is part of the work: remote, or hybrid / on-site in the Valencian Community, Spain.
 
-**[LinkedIn](https://www.linkedin.com/in/trofymenko-artem/)** · **[GitHub](https://github.com/artemtrofymenko)**
+**[LinkedIn](https://www.linkedin.com/in/trofymenko-artem/)** · **[Open-source record](https://artemtrofymenko.github.io/open-source-record/)**
